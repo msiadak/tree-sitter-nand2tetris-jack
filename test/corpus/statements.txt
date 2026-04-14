@@ -1,0 +1,82 @@
+==============
+If statements
+==============
+
+class If {
+    function void if() {
+        var int number;
+
+        let number = 5;
+        if (number = 5) {
+            return;
+        } else {
+            let number = 2;
+            return;
+        }
+    }
+}
+
+---
+
+(source_file
+  (class_declaration
+    (class_name
+      (identifier))
+    (subroutine_declaration
+      (subroutine_name
+        (identifier))
+      (subroutine_body
+        (var_declaration
+          (type)
+          (var_name
+            (identifier)))
+        (let_statement
+          (var_name
+            (identifier))
+          (expression
+            (term
+              (integer_constant))))
+        (if_statement
+          (expression
+            (term
+              (var_name
+                (identifier)))
+            (op)
+            (term
+              (integer_constant)))
+          (return_statement)
+          (let_statement
+            (var_name
+              (identifier))
+            (expression
+              (term
+                (integer_constant))))
+          (return_statement))))))
+
+========
+While statements
+========
+
+class While {
+    function void while() {
+        while (true) {
+            return;
+        }
+    }
+}
+
+---
+
+(source_file
+  (class_declaration
+    (class_name
+      (identifier))
+    (subroutine_declaration
+      (subroutine_name
+        (identifier))
+      (subroutine_body
+        (while_statement
+          (expression
+            (term
+              (keyword_constant)))
+          (return_statement))))))

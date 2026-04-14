@@ -1,0 +1,122 @@
+==================
+Empty Class
+==================
+
+class EmptyClass {}
+
+---
+
+(source_file
+  (class_declaration
+    (class_name
+      (identifier))))
+
+==================
+Class with everything
+==================
+
+class BigClass {
+    static int staticInt;
+    field char chField;
+    field boolean boolField;
+    field OtherClass otherClassField;
+
+    constructor BigClass new(char ch, boolean bool, OtherClass otherClass) {
+        let chField = ch;
+        let boolField = bool;
+        let otherClassField = otherClass;
+        return this;
+    }
+
+    function void voidFunc() {
+        return;
+    }
+
+    method char getCh() {
+        return chField;
+    }
+}
+
+---
+
+(source_file
+  (class_declaration
+    (class_name
+      (identifier))
+    (class_var_declaration
+      (type)
+      (var_name
+        (identifier)))
+    (class_var_declaration
+      (type)
+      (var_name
+        (identifier)))
+    (class_var_declaration
+      (type)
+      (var_name
+        (identifier)))
+    (class_var_declaration
+      (type
+        (class_name
+          (identifier)))
+      (var_name
+        (identifier)))
+    (subroutine_declaration
+      (type
+        (class_name
+          (identifier)))
+      (subroutine_name
+        (identifier))
+      (parameter_list
+        (type)
+        (var_name
+          (identifier))
+        (type)
+        (var_name
+          (identifier))
+        (type
+          (class_name
+            (identifier)))
+        (var_name
+          (identifier)))
+      (subroutine_body
+        (let_statement
+          (var_name
+            (identifier))
+          (expression
+            (term
+              (var_name
+                (identifier)))))
+        (let_statement
+          (var_name
+            (identifier))
+          (expression
+            (term
+              (var_name
+                (identifier)))))
+        (let_statement
+          (var_name
+            (identifier))
+          (expression
+            (term
+              (var_name
+                (identifier)))))
+        (return_statement
+          (expression
+            (term
+              (keyword_constant))))))
+    (subroutine_declaration
+      (subroutine_name
+        (identifier))
+      (subroutine_body
+        (return_statement)))
+    (subroutine_declaration
+      (type)
+      (subroutine_name
+        (identifier))
+      (subroutine_body
+        (return_statement
+          (expression
+            (term
+              (var_name
+                (identifier)))))))))

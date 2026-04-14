@@ -10,15 +10,19 @@
 export default grammar({
   name: 'nand2tetris_jack',
 
-  extras: ($) => [/\s/, seq('//', /.*/), seq('/*', /.*/, '*/')],
+  extras: ($) => [/\s/, $.comment],
 
   word: ($) => $.identifier,
+
+  supertypes: ($) => [$.statement],
 
   conflicts: ($) => [[$.var_name, $.class_name]],
 
   rules: {
     // TODO: add the actual grammar rules
     source_file: ($) => $.class_declaration,
+
+    comment: ($) => choice(seq('//', /.*/, '\n'), seq('/*', /.*/, '*/')),
 
     keyword: ($) =>
       choice(

@@ -8,7 +8,8 @@
       "scope": "source.jack",
       "file-types": ["jack"],
       "injection-regex": "^nand2tetris_jack$",
-      "class-name": "TreeSitterNand2tetrisJack"
+      "class-name": "TreeSitterNand2tetrisJack",
+      "highlights": "queries/highlights.scm"
     }
   ],
   "metadata": {
